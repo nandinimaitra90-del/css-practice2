@@ -1,0 +1,104 @@
+<html>
+<head>
+    <title>Anime images</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: rgb(26, 25, 36);
+        }
+        .gallery{
+            display: grid;
+            justify-content: center;
+            text-align: center;
+            gap: 40px;
+            margin-top: 20px;
+            margin-left: 90px;
+            margin-right: 90px;
+            margin-inline: 20px;
+            border-radius: 20px;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        }
+        .gallery img {
+            width: 300px;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;}
+        .gallery img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+        }
+        .card {
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            color: rgba(255, 255, 255, 0.8);
+            padding: 10px;
+        }
+        h2 {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5)}
+        h1{
+            text-align: left;
+            color: rgba(255, 255, 255, 0.8);
+            }
+        footer{
+            text-align: left;
+            margin-top: 20px;
+            font-weight: bold;
+            color: rgba(255, 255, 255, 0.8);
+        }
+        nav{
+            display: flex; 
+            padding: 10px;
+            position: sticky; top: 0;
+            gap: 20px;
+            text-align: center;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            font-weight: bold;
+            font-size: 18px;
+            font-family: Arial, sans-serif;
+
+        }
+           
+
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">Anime Images</a>
+    </nav>
+    <h1>Anime Gallery</h1>
+    <div class="gallery">
+        <div class="card">
+           <img src="demon slayer.jpeg" alt="Demon Slayer" width="500" height="678">
+           <h2>Tanjiro Kamado</h2>
+    </div>
+        <div class="card">
+           <img src="demon.jpeg" alt="Demon Slayer" width="500" height="678">
+           <h2>Demon Slayer</h2>
+        </div>
+        <div class="card">
+           <img src="images.jpeg" alt="Demon Slayer" width="500" height="678">
+           <h2>Naruto Uzumaki</h2>
+        </div>
+        <div class="card">
+           <img src="jjk.jpeg" alt="Demon Slayer" width="500" height="678">
+           <h2>Jujutsu Kaisen</h2>
+        </div>
+        <div class="card">
+           <img src="naruto.jpeg" alt="Demon Slayer" width="500" height="678">
+           <h2>Naruto Uzumaki</h2>
+        </div>
+        <div class="card">
+           <img src="yuta.jpeg" alt="Demon Slayer" width="500" height="678">
+           <h2>Yuta Okkotsu</h2>
+        </div>
+    </div>
+    <footer>
+        Made by Nandini
+    </footer>
+</body>
+</html>
